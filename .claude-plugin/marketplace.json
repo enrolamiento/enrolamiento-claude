@@ -1,0 +1,14 @@
+{
+  "name": "enrolamiento",
+  "owner": {
+    "name": "Enrolamiento",
+    "email": "soporte@enrolamiento.cl"
+  },
+  "plugins": [
+    {
+      "name": "enrolamiento",
+      "source": "./",
+      "description": "Consulte en solo lectura sus certificaciones de empresas ante el SII, los datos de cada empresa según el SII y sus respaldos MiPyme, con su cuenta de Enrolamiento."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "enrolamiento",
+  "displayName": "Enrolamiento",
+  "version": "0.1.0",
+  "description": "Consulte en solo lectura sus certificaciones de empresas ante el SII, los datos de cada empresa según el SII y sus respaldos MiPyme, con su cuenta de Enrolamiento.",
+  "author": {
+    "name": "Enrolamiento"
+  },
+  "keywords": ["sii", "chile", "dte", "certificacion", "mipyme"],
+  "homepage": "https://developers.enrolamiento.cl/docs/conector-mcp/",
+  "repository": "https://github.com/enrolamiento/enrolamiento-claude",
+  "license": "MIT"
+}
